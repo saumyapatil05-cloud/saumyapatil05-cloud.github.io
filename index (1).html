@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saumya Patil, cloud, DevOps and security</title>
+<meta name="claude:search" content="Personal portfolio of Saumya Patil, a second-year engineering student working toward cloud, DevOps and security roles. It shows a learning pipeline and planned projects on a simple, clean single page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--card:#fff;--ink:#14213d;--mute:#52607a;--line:#c5cfdd;--accent:#1d5fd1;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a2e;--card:#1a2540;--ink:#e8eefb;--mute:#a8b5d1;--line:#34436a;--accent:#7eaaff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111a2e;--card:#1a2540;--ink:#e8eefb;--mute:#a8b5d1;--line:#34436a;--accent:#7eaaff;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+main{max-width:40rem;margin:auto;padding:3rem 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(3rem,13vw,5rem);font-weight:800}
+h2{font-size:1.5rem;margin:3.5rem 0 1rem}
+h3{font-size:1.1rem}
+p{margin:.5rem 0;color:var(--mute)}
+.lead{font-size:1.25rem;color:var(--ink)}
+ol{list-style:none;margin:0;padding:0}
+li{position:relative;padding:0 0 1.25rem 2rem}
+li::before{content:"";position:absolute;left:0;top:.2rem;width:12px;height:12px;border:2px solid var(--accent);border-radius:50%}
+li:first-child::before{background:var(--accent)}
+li:not(:last-child)::after{content:"";position:absolute;left:7px;top:1.4rem;bottom:0;width:2px;background:var(--line)}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;padding:.75rem}
+nav a{color:var(--accent);font-weight:600;text-decoration:none}
+main a{color:var(--accent);font-weight:600}
+.term{background:#0f1b33;color:#e8eefb;border-radius:10px;padding:1rem;margin:1.5rem 0;font:15px/1.6 ui-monospace,Menlo,monospace}
+.term pre{margin:0 0 .75rem;white-space:pre-wrap;min-height:7.5rem;font:inherit}
+.term button{font:inherit;background:none;color:#9fc0ff;border:1px solid #47619a;border-radius:5px;padding:.35rem .7rem;margin:0 .35rem .35rem 0;cursor:pointer}
+.term button:hover,.term button[aria-pressed="true"]{background:#2a4477;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.75rem}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1rem 1.25rem;margin-bottom:.75rem}
+main{max-width:52rem}
+h1{letter-spacing:-.02em;padding-bottom:1rem;border-bottom:5px solid var(--accent);margin-bottom:1.25rem}
+h2{border-top:1px solid var(--line);padding-top:2rem}
+article{border-top:3px solid var(--accent);box-shadow:0 6px 18px rgba(20,33,61,.08)}
+.term{box-shadow:0 16px 36px rgba(15,27,51,.25);padding:1.5rem}
+#contact~p a{display:inline-block;border:2px solid var(--accent);border-radius:6px;padding:.55rem 1.1rem;text-decoration:none}
+#contact~p a:hover{background:var(--accent);color:var(--bg)}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saumyapatil05-cloud.github.io/">
+<meta property="og:title" content="Saumya Patil | Cloud, DevOps and Security">
+<meta property="og:description" content="Second-year engineering student building toward cloud, DevOps and security work.">
+<meta property="og:image" content="https://saumyapatil05-cloud.github.io/preview.png">
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a></nav>
+<main>
+<h1>Saumya Patil</h1>
+<div class="term">
+<pre id="out" aria-live="polite">$ whoami
+Saumya Patil: second-year engineering student.
+Biology → math → cloud security.
+Status: learning, and looking ahead to internships.</pre>
+<button data-c="whoami" aria-pressed="true">whoami</button><button data-c="learning">what am I learning?</button><button data-c="next">what’s next?</button><button data-c="hire">why talk to me?</button>
+</div>
+<script>
+(function(){
+var o=document.getElementById('out'),b=document.querySelectorAll('.term button'),t;
+var c={whoami:o.textContent,
+learning:'$ cat learning.txt\nNow: Linux, networking, Git.\nThen: Python, AWS, Docker, CI/CD, Terraform, cloud security.',
+next:'$ ./deploy --plan\n[next] Put this portfolio on AWS\n[todo] Harden a Linux server\n[todo] Build a secure CI/CD pipeline',
+hire:'$ echo $WHY\nI changed direction once and started from the basics.\nI have a clear plan, and I say what I don’t know yet.'};
+b.forEach(function(x){x.onclick=function(){
+b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});
+clearInterval(t);var s=c[x.dataset.c],i=0;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){o.textContent=s;return}
+t=setInterval(function(){i+=2;o.textContent=s.slice(0,i);if(i>=s.length)clearInterval(t)},16);
+}});
+})();
+</script>
+<p class="lead">Second-year engineering student building toward cloud, DevOps and security work.</p>
+<p>I moved from biology to math, and I’m now learning how software gets shipped, run and protected. I’m preparing for internships.</p>
+
+<h2 id="about">About me</h2>
+<p>Switching from biology to math meant starting on unfamiliar ground. I’m taking the same approach to tech: learn the fundamentals, build small things, and write down what breaks.</p>
+<p>My goal is to be internship-ready by my fifth semester, in cloud, DevOps or security.</p>
+
+<h2 id="skills">Skills I’m building</h2>
+<div class="grid">
+<article><h3>Foundations</h3><p>Linux, networking, Git</p></article>
+<article><h3>Cloud and DevOps</h3><p>AWS, Docker, CI/CD, Terraform</p></article>
+<article><h3>Security</h3><p>Access control, secrets, vulnerability scanning</p></article>
+<article><h3>Communication</h3><p>Spoken English and writing about what I learn</p></article>
+</div>
+
+<h2 id="roadmap">My learning pipeline</h2>
+<ol>
+<li><h3>Linux, networking and Git</h3><p>Current stage.</p></li>
+<li><h3>Python and shell scripting</h3><p>Up next.</p></li>
+<li><h3>AWS core services</h3><p>Compute, storage, networking and access control.</p></li>
+<li><h3>Docker, CI/CD and Terraform</h3><p>Automating builds and infrastructure.</p></li>
+<li><h3>Cloud security</h3><p>Least privilege, secrets handling and scanning in pipelines.</p></li>
+</ol>
+
+<h2 id="projects">Projects I’m planning</h2>
+<article><h3>This portfolio on AWS</h3><p>Hosted with HTTPS and redeployed automatically on every Git push.</p></article>
+<article><h3>Hardened Linux server</h3><p>SSH keys, firewall rules and log monitoring, with a written report.</p></article>
+<article><h3>Secure CI/CD pipeline</h3><p>A containerised app that is scanned for vulnerabilities before release.</p></article>
+
+<h2 id="contact">Contact</h2>
+<p>I’m happy to talk about internships, projects and learning resources.</p>
+<p><a href="https://www.linkedin.com/in/saumyapatil05/" target="_blank" rel="noopener">Connect with me on LinkedIn</a></p>
+<p><a href="https://github.com/saumyapatil05-cloud" target="_blank" rel="noopener">See my work on GitHub</a></p>
+</main>
+</body>
+</html>
